@@ -254,6 +254,10 @@ IKUN资源|IKUN资源|type: 1|api: https://www.ikunzy.org/api.php/provide/vod/at
 樱花|樱花 | 采集|type: 1|api: https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml/
 魔都资源|🤣魔都┃动漫|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/?ac=list
 3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
+黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
+桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
+乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
+lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 暴风采集|暴风┃采集|type: 1|api: https://bfzyapi.com/api.php/provide/vod/
 率率|影视 | 率率[直连]|type: 1|api: https://suoniapi.com/api.php/provide/vod/?ac=list
 天堂|🍀｜天堂｜采集|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/
@@ -275,10 +279,6 @@ php_量子资源|量子资源(CMS)|type: 1|api: https://cj.lziapi.com/api.php/pr
 php_光速资源|光速资源(CMS)|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/
 🚨快车|快车资源🔥无界|type: 1|api: https://caiji.kczyapi.com/api.php/provide/vod/
 91md|91md|type: 1|api: https://91md.me/api.php/provide/vod/
-黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
-桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
-乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
-lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 金鹰影视|金鹰影视|type: 1|api: https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json/
 360zy|☀三六🔹秒播|type: 1|api: https://360zy.com/api.php/provide/vod?
 10|👖奈飞|type: 1|api: https://api.wsyzy.net/api.php/provide/vod
