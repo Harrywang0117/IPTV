@@ -260,6 +260,10 @@ wsycj|采集|type: 1|api: https://api.wsyzy.net/api.php/provide/vod
 樱花|樱花 | 采集|type: 1|api: https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml/
 49zy|49Z｜影视|type: 1|api: https://49zyw.com/api.php/provide/vod/?ac=list
 3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
+黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
+桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
+乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
+lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 红牛资源|红牛｜资源|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/
 光速资源|光速｜资源|type: 1|api: http://api.guangsuapi.com/api.php/provide/vod/
 索尼资源|索尼｜资源|type: 1|api: https://suoniapi.com/api.php/provide/vod/
@@ -273,10 +277,6 @@ csp_xml_暴风|❤暴风资源|type: 1|api: https://bfzyapi.com/api.php/provide/
 🚨索尼|索尼资源🔥无界|type: 1|api: https://suoniapi.com/api.php/provide/vod/?ac=list
 🚨海外看|海外看🔥无界|type: 1|api: https://haiwaikan.com/api.php/provide/vod
 baofeng|暴风资源|type: 1|api: https://bfzyapi.com/api.php/provide/vod
-黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
-桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
-乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
-lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 91|🦋 传媒系列｜🔞(梯子)|type: 1|api: https://91md.me/api.php/provide/vod/
 金鹰资源|🌼金鹰┃资源🌼|type: 1|api: https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json
 爱奇艺资源|爱奇艺资源┃刺桐|type: 1|api: https://iqiyizyapi.com/api.php/provide/vod/
