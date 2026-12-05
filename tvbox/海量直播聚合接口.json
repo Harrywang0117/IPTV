@@ -859,9 +859,15 @@
       "source": "b3"
     },
     {
-      "name": "线路3",
+      "name": "线路1",
       "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
+      "source": "星微Vip"
+    },
+    {
+      "name": "线路3",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
+      "ua": "",
       "source": "星微Vip"
     },
     {
@@ -1179,12 +1185,6 @@
     {
       "name": "yuan",
       "url": "http://wangziduoqing.com/yuan/zb.txt",
-      "ua": "",
-      "source": "哈吉米"
-    },
-    {
-      "name": "应该能看",
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
       "ua": "",
       "source": "哈吉米"
     },
