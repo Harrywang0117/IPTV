@@ -1,59 +1,9 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/9 09:54:11
-# 当前直播场次: 26 场
+# 北京时间: 2026/12/10 14:15:10
+# 当前直播场次: 1 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="哥伦甲" tvg-name="[09:15] 卡利美洲 VS 布卡拉曼加 (高清K)",[09:15] 卡利美洲 VS 布卡拉曼加 (高清K)
-https://hello.ooo0ooo.top/live/4675885.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="哥伦甲" tvg-name="[09:15] 卡利美洲 VS 布卡拉曼加 (高清B)",[09:15] 卡利美洲 VS 布卡拉曼加 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4675885.m3u8?txSecret=56c05b2b0cb72b0039baf2c69df41357&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="哥伦甲" tvg-name="[09:15] 百万富翁 VS 卡利体育会 (高清K)",[09:15] 百万富翁 VS 卡利体育会 (高清K)
-https://hello.ooo0ooo.top/live/4675886.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="哥伦甲" tvg-name="[09:15] 百万富翁 VS 卡利体育会 (高清B)",[09:15] 百万富翁 VS 卡利体育会 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4675886.m3u8?txSecret=716a79a60c06b7c85df64861d4dc91eb&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:00] 凯尔特人 VS 老鹰 (中文解说15)",[08:00] 凯尔特人 VS 老鹰 (中文解说15)
-https://hdl4.hzzdkj.cn/live/92778063.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:00] 凯尔特人 VS 老鹰 (高清K)",[08:00] 凯尔特人 VS 老鹰 (高清K)
-https://hello.ooo0ooo.top/live/3963274.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[08:00] 凯尔特人 VS 老鹰 (高清B)",[08:00] 凯尔特人 VS 老鹰 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-2-3963274.m3u8?txSecret=1aeec313009247fbf2673cc58a8b2a9a&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 蒙茅斯大学 VS 拉萨尔大学 (高清K)",[08:00] 蒙茅斯大学 VS 拉萨尔大学 (高清K)
-https://hello.ooo0ooo.top/live/3951969.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 维克森林大学 VS 汉普顿大学 (高清K)",[08:00] 维克森林大学 VS 汉普顿大学 (高清K)
-https://hello.ooo0ooo.top/live/3952022.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 波尔州立大学 VS 埃文斯维尔大学 (高清K)",[08:00] 波尔州立大学 VS 埃文斯维尔大学 (高清K)
-https://hello.ooo0ooo.top/live/3952235.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 波尔州立大学 VS 埃文斯维尔大学 (高清B)",[08:00] 波尔州立大学 VS 埃文斯维尔大学 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3952235.m3u8?txSecret=e96693218edf10074998edb1f9a75cc8&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 普罗维登斯学院 VS 费尔菲尔德大学 (高清K)",[08:00] 普罗维登斯学院 VS 费尔菲尔德大学 (高清K)
-https://hello.ooo0ooo.top/live/3952370.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 普罗维登斯学院 VS 费尔菲尔德大学 (高清B)",[08:00] 普罗维登斯学院 VS 费尔菲尔德大学 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3952370.m3u8?txSecret=62942a9a9b8701c1448e159a85a1207f&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 弗吉尼亚大学 VS 贝桑库克曼大学 (高清K)",[08:00] 弗吉尼亚大学 VS 贝桑库克曼大学 (高清K)
-https://hello.ooo0ooo.top/live/3952424.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 弗吉尼亚大学 VS 贝桑库克曼大学 (高清B)",[08:00] 弗吉尼亚大学 VS 贝桑库克曼大学 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3952424.m3u8?txSecret=42122bb34bda1ea5b9485bf24834c472&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:00] 圣母大学 VS 长岛大学 (高清K)",[08:00] 圣母大学 VS 长岛大学 (高清K)
-https://hello.ooo0ooo.top/live/3952492.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[08:30] 得克萨斯理工大学 VS 内布拉斯加奥马哈大学 (高清K)",[08:30] 得克萨斯理工大学 VS 内布拉斯加奥马哈大学 (高清K)
-https://hello.ooo0ooo.top/live/3953553.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 德克萨斯大学 VS 杰克逊州立大学 (高清K)",[09:00] 德克萨斯大学 VS 杰克逊州立大学 (高清K)
-https://hello.ooo0ooo.top/live/3951883.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 南卫理公会大学 VS 德州圣安东尼大学 (高清K)",[09:00] 南卫理公会大学 VS 德州圣安东尼大学 (高清K)
-https://hello.ooo0ooo.top/live/3951930.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 南卫理公会大学 VS 德州圣安东尼大学 (高清B)",[09:00] 南卫理公会大学 VS 德州圣安东尼大学 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3951930.m3u8?txSecret=45a208010553314cb56be0c9296e4728&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 布拉德利大学 VS 威斯康星大学绿湾分校 (高清K)",[09:00] 布拉德利大学 VS 威斯康星大学绿湾分校 (高清K)
-https://hello.ooo0ooo.top/live/3952417.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 布拉德利大学 VS 威斯康星大学绿湾分校 (高清B)",[09:00] 布拉德利大学 VS 威斯康星大学绿湾分校 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3952417.m3u8?txSecret=04db9d9a349c4990dd7f830b6023406e&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 宾夕法尼亚州立大学 VS 内布拉斯加大学 (高清K)",[09:00] 宾夕法尼亚州立大学 VS 内布拉斯加大学 (高清K)
-https://hello.ooo0ooo.top/live/3952625.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 德州州立 VS 里奥格兰德河谷大学 (高清K)",[09:00] 德州州立 VS 里奥格兰德河谷大学 (高清K)
-https://hello.ooo0ooo.top/live/3953470.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[09:00] 德州州立 VS 里奥格兰德河谷大学 (高清B)",[09:00] 德州州立 VS 里奥格兰德河谷大学 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3953470.m3u8?txSecret=5eed964c03ed26eabb9ac2209934eb37&txTime=6B1A0638
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[10:00] 佐治亚大学 VS 杜克大学 (高清K)",[10:00] 佐治亚大学 VS 杜克大学 (高清K)
-https://hello.ooo0ooo.top/live/3953305.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="国际赛女" tvg-name="[14:30] 斯里兰卡女篮 VS 马尔代夫女篮 (高清K)",[14:30] 斯里兰卡女篮 VS 马尔代夫女篮 (高清K)
+https://hello.ooo0ooo.top/live/3963784.m3u8
