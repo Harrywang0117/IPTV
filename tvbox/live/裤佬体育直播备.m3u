@@ -1,9 +1,21 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/10 14:15:10
-# 当前直播场次: 1 场
+# 北京时间: 2026/12/11 16:07:31
+# 当前直播场次: 4 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="国际赛女" tvg-name="[14:30] 斯里兰卡女篮 VS 马尔代夫女篮 (高清K)",[14:30] 斯里兰卡女篮 VS 马尔代夫女篮 (高清K)
-https://hello.ooo0ooo.top/live/3963784.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳女篮" tvg-name="[16:00] 汤斯维尔火力女篮 VS 南区飞人女篮 (高清K)",[16:00] 汤斯维尔火力女篮 VS 南区飞人女篮 (高清K)
+https://hello.ooo0ooo.top/live/3925804.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳女篮" tvg-name="[16:00] 汤斯维尔火力女篮 VS 南区飞人女篮 (高清B)",[16:00] 汤斯维尔火力女篮 VS 南区飞人女篮 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3925804.m3u8?txSecret=94b574b6dfde80373a6d8442e381195b&txTime=6B1D0069
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳女联" tvg-name="[16:00] 西悉尼流浪者女足 VS 纽卡斯尔喷气机女足 (高清K)",[16:00] 西悉尼流浪者女足 VS 纽卡斯尔喷气机女足 (高清K)
+https://hello.ooo0ooo.top/live/4625700.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳女联" tvg-name="[16:00] 西悉尼流浪者女足 VS 纽卡斯尔喷气机女足 (高清B)",[16:00] 西悉尼流浪者女足 VS 纽卡斯尔喷气机女足 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4625700.m3u8?txSecret=3c2948e73b75bb7ab5bd6107e556fe5f&txTime=6B1D0069
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳NBL" tvg-name="[14:30] 新西兰破坏者 VS 悉尼国王 (高清K)",[14:30] 新西兰破坏者 VS 悉尼国王 (高清K)
+https://hello.ooo0ooo.top/live/3925938.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="澳NBL" tvg-name="[14:30] 新西兰破坏者 VS 悉尼国王 (高清B)",[14:30] 新西兰破坏者 VS 悉尼国王 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3925938.m3u8?txSecret=bbc69a817b63fb5675d3c49ce8cdfa89&txTime=6B1D0069
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印班超" tvg-name="[14:20] 班加罗尔联 VS 班加罗尔B队 (高清K)",[14:20] 班加罗尔联 VS 班加罗尔B队 (高清K)
+https://hello.ooo0ooo.top/live/4675857.m3u8
