@@ -254,6 +254,10 @@ IKUN资源|IKUN资源|type: 1|api: https://www.ikunzy.org/api.php/provide/vod/at
 樱花|樱花 | 采集|type: 1|api: https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml/
 魔都资源|🤣魔都┃动漫|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/?ac=list
 3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
+黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
+桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
+乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
+lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 U酷資源|🦋 U酷資源(有三级片)|type: 1|api: https://api.ukuapi.com/api.php/provide/vod/
 虎牙资源|🦋 虎牙资源(有三级片)|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/
 雲飛影视|🦋 雲飛影视｜追剧|type: 1|api: http://cj.lziapi.com/api.php/provide/vod/
@@ -262,10 +266,6 @@ API_如意|🦋 如意影视｜追剧|type: 1|api: https://cj.rycjapi.com/api.ph
 cj_360资源|🦋 360丨短剧|type: 1|api: https://360zy.com/api.php/provide/vod
 ttzy|🦋 天天┃影视(有三级片)🔞|type: 1|api: https://api.1080zyku.com/inc/apijson.php
 无尽资源|🦋 无尽资源｜🔞|type: 1|api: https://api.wujinapi.net/api.php/provide/vod/
-黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
-桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
-乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
-lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 10|👖奈飞|type: 1|api: https://api.wsyzy.net/api.php/provide/vod
 视频采集3|采集视频3|type: 1|api: https://ikunzyapi.com/api.php/provide/vod
 aqyzy|🍀蜜源|type: 1|api: https://iqiyizyapi.com/api.php/provide/vod
