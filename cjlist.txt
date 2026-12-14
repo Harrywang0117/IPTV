@@ -258,6 +258,10 @@ MT影剧|MT影剧|type: 1|api: https://yjzy.me/api.php/provide/vod/from/mtm3u8/a
 西瓜影视|西瓜影视|type: 1|api: https://caiji.xgzyapi.com/api.php/provide/vod/from/xiguam3u8/at/json/
 快车影视|快车影视|type: 1|api: https://caiji.kuaichezy.org/api.php/provide/vod/from/kcm3u8/at/json/
 OK影视|OK影视|type: 1|api: https://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/json/
+黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
+桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
+乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
+lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 红牛资源|红牛｜资源|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/
 光速资源|光速｜资源|type: 1|api: http://api.guangsuapi.com/api.php/provide/vod/
 索尼资源|索尼｜资源|type: 1|api: https://suoniapi.com/api.php/provide/vod/
@@ -274,10 +278,6 @@ huya|虎牙资源|type: 1|api: https://www.huyaapi.com/api.php/provide/vod
 haihua|海豚资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod
 yilingba2|1080JSON|type: 1|api: https://api.1080zyku.com/inc/apijson.php
 wujinnet|无尽NET|type: 1|api: https://api.wujinapi.net/api.php/provide/vod
-黄色仓库|AV|🦋 黄色仓库(旧)｜🔞|type: 1|api: https://hsckzy.vip/api.php/provide/vod/
-桃花资源|AV|🦋 桃花资源｜🔞|type: 1|api: https://thzy1.me/api.php/provide/vod/
-乐播资源|AV|🦋 乐播资源｜🔞|type: 1|api: https://lbapi9.com/api.php/provide/vod/
-lsb资源|AV|🦋 lsb资源｜🔞|type: 1|api: https://apilsbzy1.com/api.php/provide/vod/
 wsycj|采集|type: 1|api: https://api.wsyzy.net/api.php/provide/vod
 爱奇艺资源|爱奇艺资源┃刺桐|type: 1|api: https://iqiyizyapi.com/api.php/provide/vod/
 php_iKun资源|iKun资源(CMS)|type: 1|api: https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/
