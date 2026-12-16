@@ -1,11 +1,27 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/16 15:42:06
-# 当前直播场次: 1 场
+# 北京时间: 2026/12/17 07:03:11
+# 当前直播场次: 6 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清K)",[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清K)
-https://hello.ooo0ooo.top/live/3964485.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清B)",[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3964485.m3u8?txSecret=98ab7f0b0f797daddcdd615a42a75e8e&txTime=6B2391D0
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 克鲁塞罗 VS 摩日达斯克鲁济斯 (高清K)",[06:30] 克鲁塞罗 VS 摩日达斯克鲁济斯 (高清K)
+https://hello.ooo0ooo.top/live/3939622.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 克鲁塞罗 VS 摩日达斯克鲁济斯 (高清B)",[06:30] 克鲁塞罗 VS 摩日达斯克鲁济斯 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3939622.m3u8?txSecret=4888a538db837a372c6c28dfe15ebe5b&txTime=6B2469E8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 巴乌鲁 VS 乌法兹萨 (高清K)",[06:30] 巴乌鲁 VS 乌法兹萨 (高清K)
+https://hello.ooo0ooo.top/live/3939767.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 巴乌鲁 VS 乌法兹萨 (高清B)",[06:30] 巴乌鲁 VS 乌法兹萨 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3939767.m3u8?txSecret=7470b222e1682bff5cc65b6d8b5391e2&txTime=6B2469E8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[07:15] 巴西利亚 VS 奥萨斯科 (高清K)",[07:15] 巴西利亚 VS 奥萨斯科 (高清K)
+https://hello.ooo0ooo.top/live/3939754.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[07:15] 巴西利亚 VS 奥萨斯科 (高清B)",[07:15] 巴西利亚 VS 奥萨斯科 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3939754.m3u8?txSecret=7b51f3af5bc020faae7a4d3785756b67&txTime=6B2469E8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="玻利甲" tvg-name="[07:00] 波托西矿工 VS 玻利维亚巴洛比学院 (高清K)",[07:00] 波托西矿工 VS 玻利维亚巴洛比学院 (高清K)
+https://hello.ooo0ooo.top/live/4679330.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="玻利甲" tvg-name="[07:00] 波托西矿工 VS 玻利维亚巴洛比学院 (高清B)",[07:00] 波托西矿工 VS 玻利维亚巴洛比学院 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4679330.m3u8?txSecret=6c96223d63c3da2c138580947cae8d63&txTime=6B2469E8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="欧篮联" tvg-name="[03:45] 贝尔格莱德游击 VS 安纳托利亚艾菲斯 (高清K)",[03:45] 贝尔格莱德游击 VS 安纳托利亚艾菲斯 (高清K)
+https://hello.ooo0ooo.top/live/3926810.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="欧洲北部篮球联赛" tvg-name="[03:45] 布里斯托战斗机 VS 约纳瓦 (高清K)",[03:45] 布里斯托战斗机 VS 约纳瓦 (高清K)
+https://hello.ooo0ooo.top/live/3964540.m3u8
