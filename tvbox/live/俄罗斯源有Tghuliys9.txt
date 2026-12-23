@@ -407,7 +407,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7260/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7261/index.m3u8
 #EXTINF:0 group-title="Кино" tvg-id="3361" tvg-logo="http://epg.one/img2/3361.png" tvg-rec="3",Trash HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6396/index.m3u8
-#EXTINF:0 group-title="Кино" tvg-id="2743" tvg-logo="http://epg.one/img2/2743.png" tvg-rec="3",Ultra HD Cinema 4K
+#EXTINF:0 group-title="Кино" tvg-rec="3",Ultra HD Cinema HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/4000/index.m3u8
 #EXTINF:0 group-title="Кино" tvg-id="2804" tvg-logo="http://epg.one/img2/2804.png" tvg-rec="3",Кино UHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/5004/index.m3u8
@@ -1591,7 +1591,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6384/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/9083/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="2530" tvg-logo="http://epg.one/img2/2530.png" tvg-rec="3",Старт FHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2154/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-id="3117" tvg-logo="http://epg.one/img2/3117.png" tvg-rec="3",Super Tennis FHD IT
+#EXTINF:0 group-title="Спорт" tvg-rec="3",Tennis Channel 2 US
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6079/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="5891" tvg-logo="http://epg.one/img2/5891.png" tvg-rec="0",QSport.KG HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/15238/index.m3u8
@@ -1603,8 +1603,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/10058/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/10057/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="4605" tvg-logo="http://epg.one/img2/4605.png" tvg-rec="0",Хоккей ТВ HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/10039/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="0",ЖИВИ!
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19252/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="7",ЖИВИ!
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/738/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="113" tvg-logo="http://epg.one/img2/113.png" tvg-rec="3",ЖИВИ! orig
@@ -1719,7 +1717,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19073/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19074/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="6529" tvg-logo="http://epg.one/img2/6529.png" tvg-rec="0",Tivibu Spor 3 HD TR
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19076/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-id="6555" tvg-logo="http://epg.one/img2/6555.png" tvg-rec="0",Sky Sport 24 FHD IT
+#EXTINF:0 group-title="Спорт" tvg-id="6555" tvg-logo="http://epg.one/img2/6555.png" tvg-rec="0",Sky Sport 24 HD IT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19107/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-rec="0",SportItalia Calcio HD IT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19108/index.m3u8
@@ -1729,7 +1727,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19111/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19113/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="6544" tvg-logo="http://epg.one/img2/6544.png" tvg-rec="0",Eurosport 2 HD IT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19116/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-id="6555" tvg-logo="http://epg.one/img2/6555.png" tvg-rec="0",Sky Sport 24 HD IT
+#EXTINF:0 group-title="Спорт" tvg-rec="0",Sky Sport 24 FHD IT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19127/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="6556" tvg-logo="http://epg.one/img2/6556.png" tvg-rec="0",Sky Sport Arena HD IT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19128/index.m3u8
@@ -1835,8 +1833,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20092/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20093/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="7667" tvg-logo="http://epg.one/img2/7667.png" tvg-rec="0",Большой Эфир HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/14012/index.m3u8
-#EXTINF:0 group-title="Спорт" tvg-id="88012" tvg-logo="http://epg.one/img2/88012.png" tvg-rec="0",Vital Sport Drive
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20160/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="6816" tvg-logo="http://epg.one/img2/6816.png" tvg-rec="0",Silk Sport 3 FHD GE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20146/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="6795" tvg-logo="http://epg.one/img2/6795.png" tvg-rec="0",Silk Sport 1 FHD GE
@@ -2129,7 +2125,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/9270/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/152/index.m3u8
 #EXTINF:0 group-title="Познавательные" tvg-id="7635" tvg-logo="http://epg.one/img2/7635.png" tvg-rec="3",FoodTime FHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2418/index.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-rec="0",Fon TV HD
+#EXTINF:0 group-title="Познавательные" tvg-rec="0",FON TV HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/10025/index.m3u8
 #EXTINF:0 group-title="Познавательные" tvg-id="7635" tvg-logo="http://epg.one/img2/7635.png" tvg-rec="7",FoodTime HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/918/index.m3u8
@@ -2175,7 +2171,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/15219/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/703/index.m3u8
 #EXTINF:0 group-title="Познавательные" tvg-id="2028" tvg-logo="http://epg.one/img2/2028.png" tvg-rec="0",Моя Стихия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7349/index.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-id="2745" tvg-logo="http://epg.one/img2/2745.png" tvg-rec="3",Home 4K
+#EXTINF:0 group-title="Познавательные" tvg-rec="3",Home 4K HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/4002/index.m3u8
 #EXTINF:0 group-title="Познавательные" tvg-id="4444" tvg-logo="http://epg.one/img2/4444.png" tvg-rec="3",Наша Сибирь HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/4003/index.m3u8
@@ -2827,9 +2823,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/16140/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/14237/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-id="6011" tvg-logo="http://epg.one/img2/6011.png" tvg-rec="0",InRating TV HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/16020/index.m3u8
-#EXTINF:0 group-title="Музыка" tvg-id="6012" tvg-logo="http://epg.one/img2/6012.png" tvg-rec="0",Радио Шансон HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/16036/index.m3u8
-#EXTINF:0 group-title="Музыка" tvg-id="2637" tvg-logo="http://epg.one/img2/2637.png" tvg-rec="0",Idman TV HD AZ
+#EXTINF:0 group-title="Музыка" tvg-rec="0",AzTV Idman HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/16044/index.m3u8
 #EXTINF:0 group-title="Музыка" tvg-id="6191" tvg-logo="http://epg.one/img2/6191.png" tvg-rec="0",Радио Хит HD (Орск)
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/17048/index.m3u8
@@ -4075,7 +4069,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/12011/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6402/index.m3u8
 #EXTINF:0 group-title="Эстония | Eesti" tvg-id="3368" tvg-logo="http://epg.one/img2/3368.png" tvg-rec="3",ETV2 EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6403/index.m3u8
-#EXTINF:0 group-title="Эстония | Eesti" tvg-id="3369" tvg-logo="http://epg.one/img2/3369.png" tvg-rec="3",Kanal 2 EE
+#EXTINF:0 group-title="Эстония | Eesti" tvg-rec="3",Kanal 2 HD EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6404/index.m3u8
 #EXTINF:0 group-title="Эстония | Eesti" tvg-id="5343" tvg-logo="http://epg.one/img2/5343.png" tvg-rec="0",ETV+ EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/14133/index.m3u8
@@ -4089,7 +4083,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/18004/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/18000/index.m3u8
 #EXTINF:0 group-title="Эстония | Eesti" tvg-id="3381" tvg-logo="http://epg.one/img2/3381.png" tvg-rec="0",Go3 Sport 2 HD EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/18001/index.m3u8
-#EXTINF:0 group-title="Эстония | Eesti" tvg-id="3369" tvg-logo="http://epg.one/img2/3369.png" tvg-rec="0",Kanal 2 HD EE
+#EXTINF:0 group-title="Эстония | Eesti" tvg-id="3369" tvg-logo="http://epg.one/img2/3369.png" tvg-rec="0",Kanal 2 EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/18002/index.m3u8
 #EXTINF:0 group-title="Эстония | Eesti" tvg-id="7231" tvg-logo="http://epg.one/img2/7231.png" tvg-rec="0",Kanal 7 HD EE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20079/index.m3u8
@@ -4261,7 +4255,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7168/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2196/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2551" tvg-logo="http://epg.one/img2/2551.png" tvg-rec="3",ARB 24 HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2188/index.m3u8
-#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2637" tvg-logo="http://epg.one/img2/2637.png" tvg-rec="3",Idman TV AZ
+#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-rec="3",AzTV Idman AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2198/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2553" tvg-logo="http://epg.one/img2/2553.png" tvg-rec="3",Space TV AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2190/index.m3u8
@@ -4275,13 +4269,13 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/1050/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2195/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2635" tvg-logo="http://epg.one/img2/2635.png" tvg-rec="3",ARB TV HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2187/index.m3u8
-#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2557" tvg-logo="http://epg.one/img2/2557.png" tvg-rec="3",Mədəniyyət TV AZ
+#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-rec="3",AzTV 2 AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2197/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2552" tvg-logo="http://epg.one/img2/2552.png" tvg-rec="3",ARB Gunes HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2189/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2558" tvg-logo="http://epg.one/img2/2558.png" tvg-rec="3",Xəzər TV AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2199/index.m3u8
-#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2134" tvg-logo="http://epg.one/img2/2134.png" tvg-rec="3",AzTV AZ
+#EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-rec="3",AzTV 1 AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/966/index.m3u8
 #EXTINF:0 group-title="Азербайджан | Azərbaycan" tvg-id="2636" tvg-logo="http://epg.one/img2/2636.png" tvg-rec="3",CBC Sport AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2193/index.m3u8
@@ -4305,7 +4299,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6064/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6065/index.m3u8
 #EXTINF:0 group-title="Германия | Germany" tvg-id="2996" tvg-logo="http://epg.one/img2/2996.png" tvg-rec="3",VOX HD DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6061/index.m3u8
-#EXTINF:0 group-title="Германия | Germany" tvg-id="2995" tvg-logo="http://epg.one/img2/2995.png" tvg-rec="3",Sat.1 HD DE
+#EXTINF:0 group-title="Германия | Germany" tvg-rec="3",Sat.1 DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6060/index.m3u8
 #EXTINF:0 group-title="Германия | Germany" tvg-id="3072" tvg-logo="http://epg.one/img2/3072.png" tvg-rec="3",ZDF HD DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/6059/index.m3u8
@@ -5335,7 +5329,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2529/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2530/index.m3u8
 #EXTINF:0 group-title="Португалия | Portugal" tvg-id="2915" tvg-logo="http://epg.one/img2/2915.png" tvg-rec="3",DAZN 1 HD PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2531/index.m3u8
-#EXTINF:0 group-title="Португалия | Portugal" tvg-id="2916" tvg-logo="http://epg.one/img2/2916.png" tvg-rec="3",DAZN 2 FHD PT
+#EXTINF:0 group-title="Португалия | Portugal" tvg-id="2916" tvg-logo="http://epg.one/img2/2916.png" tvg-rec="3",DAZN 2 HD PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2532/index.m3u8
 #EXTINF:0 group-title="Португалия | Portugal" tvg-id="2918" tvg-logo="http://epg.one/img2/2918.png" tvg-rec="3",DAZN 4 FHD PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2534/index.m3u8
@@ -5383,8 +5377,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7341/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7342/index.m3u8
 #EXTINF:0 group-title="Великобритания | United Kingdom" tvg-id="4577" tvg-logo="http://epg.one/img2/4577.png" tvg-rec="0",Sky Sports Cricket HD UK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7343/index.m3u8
-#EXTINF:0 group-title="Великобритания | United Kingdom" tvg-id="4578" tvg-logo="http://epg.one/img2/4578.png" tvg-rec="0",Sky Sports Golf HD UK
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/7344/index.m3u8
 #EXTINF:0 group-title="Великобритания | United Kingdom" tvg-id="6591" tvg-logo="http://epg.one/img2/6591.png" tvg-rec="0",BBC One HD UK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/19176/index.m3u8
 #EXTINF:0 group-title="Великобритания | United Kingdom" tvg-id="6592" tvg-logo="http://epg.one/img2/6592.png" tvg-rec="0",BBC Two HD UK
@@ -6267,23 +6259,29 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/20090/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/18053/index.m3u8
 #EXTINF:0 group-title="Взрослые" tvg-id="3133" tvg-logo="http://epg.one/img2/3133.png" tvg-rec="0",21 Sextury
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/12205/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Ты супер!
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",Magic Christmas
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/176/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",VF Новогодний камин 1 UHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/175/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",MM Holidays HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/174/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Ты Супер!
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/173/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Следствие вели...
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Следствие вели...
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/172/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Своя игра
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Своя игра
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/171/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Балабол
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Балабол
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/170/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Невский
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Невский
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/169/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Шеф
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Шеф
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/168/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Первый отдел
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Первый отдел
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/167/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Пять минут тишины
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Пять минут тишины
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/166/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Пёс
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Пёс
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/165/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2264" tvg-logo="http://epg.one/img2/2264.png" tvg-rec="0",Инфоканал
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/435/index.m3u8
@@ -6311,8 +6309,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32340/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32339/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11905" tvg-logo="http://epg.one/img2/11905.png" tvg-rec="0",STV HD UK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32338/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",Sky Sports Main Event HD UK
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32336/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11791" tvg-logo="http://epg.one/img2/11791.png" tvg-rec="0",More4 UK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32334/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11773" tvg-logo="http://epg.one/img2/11773.png" tvg-rec="0",Channel 4 HD UK
@@ -6423,8 +6419,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32264/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32263/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11887" tvg-logo="http://epg.one/img2/11887.png" tvg-rec="0",Gulli Midi HD FR
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32262/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="11765" tvg-logo="http://epg.one/img2/11765.png" tvg-rec="0",Crime + Investigation UK
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32259/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11764" tvg-logo="http://epg.one/img2/11764.png" tvg-rec="0",U&Dave UK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32258/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11762" tvg-logo="http://epg.one/img2/11762.png" tvg-rec="0",U&Eden UK
@@ -6495,7 +6489,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32212/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32211/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2558" tvg-logo="http://epg.one/img2/2558.png" tvg-rec="0",Xəzər TV HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32210/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="2557" tvg-logo="http://epg.one/img2/2557.png" tvg-rec="0",Mədəniyyət TV HD AZ
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",AzTV 2 HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32209/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11945" tvg-logo="http://epg.one/img2/11945.png" tvg-rec="0",Real TV HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32208/index.m3u8
@@ -6503,7 +6497,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32208/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32207/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2555" tvg-logo="http://epg.one/img2/2555.png" tvg-rec="0",Ictimai TV HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32206/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="2134" tvg-logo="http://epg.one/img2/2134.png" tvg-rec="0",AzTV HD AZ
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",AzTV 1 HD AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32205/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11950" tvg-logo="http://epg.one/img2/11950.png" tvg-rec="0",Marneuli TV GE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32204/index.m3u8
@@ -6579,8 +6573,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32163/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32162/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="93262" tvg-logo="http://epg.one/img2/93262.png" tvg-rec="0",Humor Channel HD IL
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32161/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="12004" tvg-logo="http://epg.one/img2/12004.png" tvg-rec="0",Vacation Channel HD IL
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32160/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="12003" tvg-logo="http://epg.one/img2/12003.png" tvg-rec="0",Reality Channel HD IL
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32159/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="9111" tvg-logo="http://epg.one/img2/9111.png" tvg-rec="0",Game Show Channel HD IL
@@ -6665,7 +6657,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32118/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32117/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11920" tvg-logo="http://epg.one/img2/11920.png" tvg-rec="0",Super+ HD UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32116/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="11919" tvg-logo="http://epg.one/img2/11919.png" tvg-rec="0",Твій Серіал HD UA
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",Розпакуй Хіт Лайн UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32115/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="4373" tvg-logo="http://epg.one/img2/4373.png" tvg-rec="0",Bridge Classic
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32113/index.m3u8
@@ -6733,8 +6725,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32071/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32070/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2266" tvg-logo="http://epg.one/img2/2266.png" tvg-rec="0",Euronews Russian TR
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32069/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",TraLaLa DSN RO
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32067/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="3533" tvg-logo="http://epg.one/img2/3533.png" tvg-rec="0",ARY News PK
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/32066/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11744" tvg-logo="http://epg.one/img2/11744.png" tvg-rec="0",Capital News PK
@@ -6961,7 +6951,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31958/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31957/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2917" tvg-logo="http://epg.one/img2/2917.png" tvg-rec="0",DAZN 3 HD PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31956/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="2916" tvg-logo="http://epg.one/img2/2916.png" tvg-rec="0",DAZN 2 HD PT
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",DAZN 2 FHD PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31955/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2915" tvg-logo="http://epg.one/img2/2915.png" tvg-rec="0",DAZN 1 PT
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31954/index.m3u8
@@ -7021,7 +7011,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31925/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31924/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="6029" tvg-logo="http://epg.one/img2/6029.png" tvg-rec="0",Первый Российский Национальный Канал HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31923/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="11350" tvg-logo="http://epg.one/img2/11350.png" tvg-rec="0",Bridge Этно HD
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",Bridge Лайв HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31922/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11349" tvg-logo="http://epg.one/img2/11349.png" tvg-rec="0",Вкус HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31921/index.m3u8
@@ -7045,8 +7035,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31913/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31912/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2757" tvg-logo="http://epg.one/img2/2757.png" tvg-rec="0",Мультиландия HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31910/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="11465" tvg-logo="http://epg.one/img2/11465.png" tvg-rec="0",360 (Иркутск)
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31909/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="11342" tvg-logo="http://epg.one/img2/11342.png" tvg-rec="0",Suspenso HD ES
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31906/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="9396" tvg-logo="http://epg.one/img2/9396.png" tvg-rec="0",We Sport TV HD MD
@@ -7369,7 +7357,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/2002/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/872/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2301" tvg-logo="http://epg.one/img2/2301.png" tvg-rec="7",Shopping Live
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/860/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ. Скорая помощь
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",НТВ Скорая помощь
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/134/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2770" tvg-logo="http://epg.one/img2/2770.png" tvg-rec="3",Gametoon
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/5049/index.m3u8
@@ -7639,7 +7627,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31371/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31378/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="8120" tvg-logo="http://epg.one/img2/8120.png" tvg-rec="0",Schlager Deluxe HD DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31379/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="2995" tvg-logo="http://epg.one/img2/2995.png" tvg-rec="0",Sat.1 DE
+#EXTINF:0 group-title="новые каналы" tvg-rec="0",Sat.1 HD DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31380/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="7858" tvg-logo="http://epg.one/img2/7858.png" tvg-rec="0",Sat.1 Emotions HD DE
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31381/index.m3u8
@@ -8033,8 +8021,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31731/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31732/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="723" tvg-logo="http://epg.one/img2/723.png" tvg-rec="0",Наука UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31733/index.m3u8
-#EXTINF:0 group-title="новые каналы" tvg-id="2150" tvg-logo="http://epg.one/img2/2150.png" tvg-rec="0",Obozrevatel TV HD UA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31734/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="8859" tvg-logo="http://epg.one/img2/8859.png" tvg-rec="0",Перший Міський HD (Кривий Ріг) UA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/EDTZN7ANS84N86/31736/index.m3u8
 #EXTINF:0 group-title="новые каналы" tvg-id="2118" tvg-logo="http://epg.one/img2/2118.png" tvg-rec="0",Рада HD UA
