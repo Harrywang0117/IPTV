@@ -1,29 +1,13 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/25 05:16:11
-# 当前直播场次: 5 场
+# 北京时间: 2026/12/26 05:22:52
+# 当前直播场次: 3 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 敦伯霍登 VS 阿内特加登斯 (高清K)",[04:00] 敦伯霍登 VS 阿内特加登斯 (高清K)
-https://hello.ooo0ooo.top/live/4680589.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 敦伯霍登 VS 阿内特加登斯 (高清H)",[04:00] 敦伯霍登 VS 阿内特加登斯 (高清H)
-https://hello.ooo0ooo.top/play/4680589.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 敦伯霍登 VS 阿内特加登斯 (高清B)",[04:00] 敦伯霍登 VS 阿内特加登斯 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4680589.m3u8?txSecret=76388ddccb289d0eb27df5e1ef132b9d&txTime=6B2EDC98
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 纯果FC VS 蒙特歌湾联 (高清K)",[04:00] 纯果FC VS 蒙特歌湾联 (高清K)
-https://hello.ooo0ooo.top/live/4680591.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 纯果FC VS 蒙特歌湾联 (高清H)",[04:00] 纯果FC VS 蒙特歌湾联 (高清H)
-https://hello.ooo0ooo.top/play/4680591.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 纯果FC VS 蒙特歌湾联 (高清B)",[04:00] 纯果FC VS 蒙特歌湾联 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4680591.m3u8?txSecret=1b13f2048efbfcebd71cfebd47f4fd93&txTime=6B2EDC98
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 莫利尼斯联 VS 查珀尔顿 (高清K)",[04:00] 莫利尼斯联 VS 查珀尔顿 (高清K)
-https://hello.ooo0ooo.top/live/4680592.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 莫利尼斯联 VS 查珀尔顿 (高清H)",[04:00] 莫利尼斯联 VS 查珀尔顿 (高清H)
-https://hello.ooo0ooo.top/play/4680592.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:00] 莫利尼斯联 VS 查珀尔顿 (高清B)",[04:00] 莫利尼斯联 VS 查珀尔顿 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4680592.m3u8?txSecret=0e3f1ef2bbc76b24592e0ce3b61d81e2&txTime=6B2EDC98
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:30] 竞技联队 VS 普莱森特法山 (高清K)",[04:30] 竞技联队 VS 普莱森特法山 (高清K)
-https://hello.ooo0ooo.top/live/4680590.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="牙买超" tvg-name="[04:30] 竞技联队 VS 普莱森特法山 (高清B)",[04:30] 竞技联队 VS 普莱森特法山 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4680590.m3u8?txSecret=a422b9b21866dcdef9caf68108a5f710&txTime=6B2EDC98
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清K)",[03:30] 热火 VS 凯尔特人 (高清K)
+https://hello.ooo0ooo.top/live/3931247.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清H)",[03:30] 热火 VS 凯尔特人 (高清H)
+https://hello.ooo0ooo.top/play/3931247.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清B)",[03:30] 热火 VS 凯尔特人 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931247.m3u8?txSecret=51507c143073dc225b89d8c230abde52&txTime=6B302FF8
