@@ -1,13 +1,81 @@
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/26 05:22:52
-# 当前直播场次: 3 场
+# 北京时间: 2026/12/27 04:06:48
+# 当前直播场次: 17 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清K)",[03:30] 热火 VS 凯尔特人 (高清K)
-https://hello.ooo0ooo.top/live/3931247.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清H)",[03:30] 热火 VS 凯尔特人 (高清H)
-https://hello.ooo0ooo.top/play/3931247.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[03:30] 热火 VS 凯尔特人 (高清B)",[03:30] 热火 VS 凯尔特人 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931247.m3u8?txSecret=51507c143073dc225b89d8c230abde52&txTime=6B302FF8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="奥地利篮球超级联赛" tvg-name="[01:00] 特拉斯基兴狮子 VS UBSC 格拉茨 (高清K)",[01:00] 特拉斯基兴狮子 VS UBSC 格拉茨 (高清K)
+https://hello.ooo0ooo.top/live/3928778.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="奥地利篮球超级联赛" tvg-name="[01:30] SKN 圣珀尔滕 VS 克洛斯特新堡公爵 (高清K)",[01:30] SKN 圣珀尔滕 VS 克洛斯特新堡公爵 (高清K)
+https://hello.ooo0ooo.top/live/3928813.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 标准列日 VS 圣吉罗斯 (高清K)",[03:45] 标准列日 VS 圣吉罗斯 (高清K)
+https://hello.ooo0ooo.top/live/4558971.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 标准列日 VS 圣吉罗斯 (高清H)",[03:45] 标准列日 VS 圣吉罗斯 (高清H)
+https://hello.ooo0ooo.top/play/4558971.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 标准列日 VS 圣吉罗斯 (高清B)",[03:45] 标准列日 VS 圣吉罗斯 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4558971.m3u8?txSecret=19ceafa0da7228b00b8070fc3d346cd5&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 拉路维尔 VS SK贝弗伦 (高清K)",[03:45] 拉路维尔 VS SK贝弗伦 (高清K)
+https://hello.ooo0ooo.top/live/4558976.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 拉路维尔 VS SK贝弗伦 (高清H)",[03:45] 拉路维尔 VS SK贝弗伦 (高清H)
+https://hello.ooo0ooo.top/play/4558976.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="比甲" tvg-name="[03:45] 拉路维尔 VS SK贝弗伦 (高清B)",[03:45] 拉路维尔 VS SK贝弗伦 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4558976.m3u8?txSecret=fe3c748cb8fd8bb8ad6c01a1842e47db&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="波篮甲" tvg-name="[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清K)",[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清K)
+https://hello.ooo0ooo.top/live/3927735.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="波篮甲" tvg-name="[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清H)",[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清H)
+https://hello.ooo0ooo.top/play/3927735.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="波篮甲" tvg-name="[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清B)",[03:00] 斯拉斯克 VS 华沙莱吉亚 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3927735.m3u8?txSecret=b2e3e35268360ea80f80ee46237bfbec&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 中央德国 VS 开姆尼茨 (高清K)",[03:00] 中央德国 VS 开姆尼茨 (高清K)
+https://hello.ooo0ooo.top/live/3936145.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 中央德国 VS 开姆尼茨 (高清H)",[03:00] 中央德国 VS 开姆尼茨 (高清H)
+https://hello.ooo0ooo.top/play/3936145.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 中央德国 VS 开姆尼茨 (高清B)",[03:00] 中央德国 VS 开姆尼茨 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3936145.m3u8?txSecret=39a20e8451cf06b9098d05019e23dacd&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 维切塔 VS 特力康 (高清K)",[03:00] 维切塔 VS 特力康 (高清K)
+https://hello.ooo0ooo.top/live/3936174.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 维切塔 VS 特力康 (高清H)",[03:00] 维切塔 VS 特力康 (高清H)
+https://hello.ooo0ooo.top/play/3936174.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="德篮甲" tvg-name="[03:00] 维切塔 VS 特力康 (高清B)",[03:00] 维切塔 VS 特力康 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3936174.m3u8?txSecret=dea711a7fba54cc93df1d4a0dd3023f9&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="法国篮球乙级联赛" tvg-name="[02:00] 昂蒂布鲨鱼 VS 勒瓦卢瓦大都会篮球俱乐部 (高清K)",[02:00] 昂蒂布鲨鱼 VS 勒瓦卢瓦大都会篮球俱乐部 (高清K)
+https://hello.ooo0ooo.top/live/3937747.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="法篮甲" tvg-name="[03:30] 里昂维勒班 VS 第戎 (高清K)",[03:30] 里昂维勒班 VS 第戎 (高清K)
+https://hello.ooo0ooo.top/live/3941691.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="法篮甲" tvg-name="[03:30] 里昂维勒班 VS 第戎 (高清B)",[03:30] 里昂维勒班 VS 第戎 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3941691.m3u8?txSecret=4db75989963264786365b743002600e3&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="马里甲" tvg-name="[02:30] 德比学院 VS 昂泽 (高清K)",[02:30] 德比学院 VS 昂泽 (高清K)
+https://hello.ooo0ooo.top/live/4683307.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="摩洛超" tvg-name="[04:00] 梅克内斯 VS 玛利比菲斯 (高清K)",[04:00] 梅克内斯 VS 玛利比菲斯 (高清K)
+https://hello.ooo0ooo.top/live/4632915.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="摩洛超" tvg-name="[04:00] 梅克内斯 VS 玛利比菲斯 (高清H)",[04:00] 梅克内斯 VS 玛利比菲斯 (高清H)
+https://hello.ooo0ooo.top/play/4632915.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="摩洛超" tvg-name="[04:00] 梅克内斯 VS 玛利比菲斯 (高清B)",[04:00] 梅克内斯 VS 玛利比菲斯 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4632915.m3u8?txSecret=2ea09189856548739177842580fbf98e&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="斯洛文尼亚篮球杯" tvg-name="[01:00] 特里格拉夫克拉尼 VS 森库尔 (高清K)",[01:00] 特里格拉夫克拉尼 VS 森库尔 (高清K)
+https://hello.ooo0ooo.top/live/3965139.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:00] 博洛尼亚 VS 德索纳 (高清K)",[03:00] 博洛尼亚 VS 德索纳 (高清K)
+https://hello.ooo0ooo.top/live/3950508.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:00] 博洛尼亚 VS 德索纳 (高清H)",[03:00] 博洛尼亚 VS 德索纳 (高清H)
+https://hello.ooo0ooo.top/play/3950508.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:00] 博洛尼亚 VS 德索纳 (高清B)",[03:00] 博洛尼亚 VS 德索纳 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3950508.m3u8?txSecret=58d481b864d407fa9c67286c827db26a&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:30] 维罗纳 VS 威尼斯雷耶 (高清K)",[03:30] 维罗纳 VS 威尼斯雷耶 (高清K)
+https://hello.ooo0ooo.top/live/3950510.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:30] 维罗纳 VS 威尼斯雷耶 (高清H)",[03:30] 维罗纳 VS 威尼斯雷耶 (高清H)
+https://hello.ooo0ooo.top/play/3950510.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:30] 维罗纳 VS 威尼斯雷耶 (高清B)",[03:30] 维罗纳 VS 威尼斯雷耶 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3950510.m3u8?txSecret=a67c98e76ef43f2cfbc4b53b84b41f87&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="英超" tvg-name="[04:00] 纽卡斯尔联 VS 曼城 (高清K)",[04:00] 纽卡斯尔联 VS 曼城 (高清K)
+https://hello.ooo0ooo.top/live/4558720.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="英超" tvg-name="[04:00] 纽卡斯尔联 VS 曼城 (高清H)",[04:00] 纽卡斯尔联 VS 曼城 (高清H)
+https://hello.ooo0ooo.top/play/4558720.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="英超" tvg-name="[04:00] 纽卡斯尔联 VS 曼城 (高清B)",[04:00] 纽卡斯尔联 VS 曼城 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-1-4558720.m3u8?txSecret=8832ba14032dd7b6992e370042dec40c&txTime=6B316FA8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="ABA篮球甲级联赛" tvg-name="[01:30] 布杜克诺斯特 VS FMP贝尔格莱德 (高清K)",[01:30] 布杜克诺斯特 VS FMP贝尔格莱德 (高清K)
+https://hello.ooo0ooo.top/live/3942617.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[02:00] 开拓者 VS 奇才 (高清K)",[02:00] 开拓者 VS 奇才 (高清K)
+https://hello.ooo0ooo.top/live/3931880.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[02:00] 开拓者 VS 奇才 (高清B)",[02:00] 开拓者 VS 奇才 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931880.m3u8?txSecret=8014f0e41101030e51b3a854a63c83c6&txTime=6B316FA8
