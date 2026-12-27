@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-26 20:04:37",
+  "time": "2026-12-27 20:42:12",
   "output_dir": "/home/runner/work/IPTV/IPTV/ry",
   "total": 8,
   "success": 5,
@@ -7,9 +7,8 @@
     {
       "name": "潇洒下载",
       "url": "https://9877.kstore.space/single.json",
-      "file": null,
-      "ok": false,
-      "error": "all failed: HTTP 429"
+      "file": "./ry/潇洒下载.json",
+      "ok": true
     },
     {
       "name": "奇奇下载",
@@ -34,8 +33,9 @@
     {
       "name": "柒豪下载",
       "url": "https://raw.gitcode.com/qihao/qihaoyyds/raw/main/版本.json",
-      "file": "./ry/柒豪下载.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 418"
     },
     {
       "name": "天神下载",
